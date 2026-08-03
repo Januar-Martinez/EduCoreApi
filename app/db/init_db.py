@@ -1,5 +1,5 @@
 from app.db.database import engine, Base
-from app.models import student, instructor, course, Enrollment
+from app.models import student, instructor, course, enrollment
 
 
 def init_db():
